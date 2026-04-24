@@ -4,6 +4,10 @@
 
 This is a Pomodoro timer web application built with React and TypeScript. It helps users manage their work sessions and breaks using the Pomodoro Technique - a time management method that breaks work into focused intervals with short breaks in between.
 
+## 🌐 Live Site
+
+**Try it out here:** https://pomodoro.princej02-dev.workers.dev
+
 ## ✨ Features
 
 - **Three Timer Phases**: Focus (25 min), Short Break (5 min), Long Break (15 min)
